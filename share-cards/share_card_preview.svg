@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bgMint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3FBF2"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6F2FF"/>
+    </linearGradient>
+    <linearGradient id="accentPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bgMint)"/>
+
+  <!-- Top Bar -->
+  <rect x="72" y="96" width="370" height="68" rx="34" fill="#D1FAE5"/>
+  <text x="257" y="139" font-family="sans-serif" font-size="26" font-weight="700" fill="#065F46" text-anchor="middle">BROOM • SAPU BERSIH</text>
+
+  <rect x="738" y="96" width="270" height="68" rx="34" fill="#DBEAFE"/>
+  <text x="873" y="139" font-family="sans-serif" font-size="26" font-weight="700" fill="#1D4ED8" text-anchor="middle">STREAK 7 HARI</text>
+
+  <!-- Center Highlight -->
+  <text x="540" y="650" font-family="sans-serif" font-size="34" font-weight="700" fill="#475569" letter-spacing="4" text-anchor="middle">TOTAL SAMPAH TERSAPU</text>
+  <text x="540" y="830" font-family="sans-serif" font-size="168" font-weight="800" fill="#065F46" text-anchor="middle">15.0 GB</text>
+
+  <rect x="110" y="910" width="860" height="220" rx="40" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="4"/>
+  <text x="540" y="995" font-family="sans-serif" font-size="38" font-weight="700" fill="#0F172A" text-anchor="middle">Aku baru saja menyapu 15 GB sampah</text>
+  <text x="540" y="1055" font-family="sans-serif" font-size="38" font-weight="700" fill="#0F172A" text-anchor="middle">dari HP-ku! HP-ku sekarang ngebut lagi</text>
+
+  <rect x="340" y="1200" width="400" height="72" rx="36" fill="url(#accentPill)"/>
+  <text x="540" y="1246" font-family="sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">SAPU TUNTAS • 60FPS</text>
+
+  <!-- Footer -->
+  <line x1="72" y1="1730" x2="1008" y2="1730" stroke="#CBD5E1" stroke-width="3"/>
+  <text x="72" y="1800" font-family="sans-serif" font-size="30" font-weight="700" fill="#334155">Broom (Sapu) App</text>
+  <text x="1008" y="1800" font-family="sans-serif" font-size="30" font-weight="700" fill="#0E7C66" text-anchor="end">#BroomSapu #HPKebut</text>
+</svg>
